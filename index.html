@@ -1,17 +1,82 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Sparky King</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sparky King | Binoy Biju</title>
 <style>
-body{ background:#0f0f0f; color:white; text-align:center; font-family:Arial; padding-top:100px; }
-h1{ font-size:50px; color:#ffcc00; }
-a{ color:#00e5ff; text-decoration:none; font-size:20px; }
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#0a0a0a;color:white}
+nav{display:flex;justify-content:space-between;padding:20px 40px;position:fixed;width:100%;background:rgba(0,0,0,0.8);backdrop-filter:blur(10px);z-index:10}
+nav b{font-size:22px;color:#ffcc00}
+nav a{color:white;text-decoration:none;margin-left:20px;font-size:15px}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px;background:radial-gradient(circle at top,#2b1a00,#0a0a0a 60%)}
+.hero span{background:#ffcc00;color:black;padding:6px 14px;border-radius:20px;font-weight:bold;font-size:13px}
+.hero h1{font-size:55px;margin:20px 0 10px;line-height:1.1}
+.hero h1 i{color:#ffcc00;font-style:normal}
+.hero p{color:#bbb;max-width:600px;font-size:18px;line-height:1.6}
+.btns{margin-top:30px;display:flex;gap:15px;flex-wrap:wrap;justify-content:center}
+.btn{background:#ffcc00;color:black;padding:13px 28px;border-radius:30px;text-decoration:none;font-weight:bold}
+.btn2{border:1px solid #555;color:white;padding:13px 28px;border-radius:30px;text-decoration:none}
+section{padding:70px 20px;max-width:900px;margin:auto}
+h2{font-size:32px;margin-bottom:20px}
+h2 span{color:#ffcc00}
+.card{background:#151515;padding:25px;border-radius:16px;margin-bottom:15px;border:1px solid #222}
+.card h3{margin-bottom:8px;color:#ffcc00}
+.card p{color:#bbb;line-height:1.6}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skills div{background:#1e1e1e;border:1px solid #333;padding:10px 18px;border-radius:20px;font-size:14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+@media(max-width:600px){.hero h1{font-size:38px}.grid{grid-template-columns:1fr}nav{padding:15px 20px}}
+footer{text-align:center;padding:30px;color:#777;border-top:1px solid #222}
+footer a{color:#ffcc00;text-decoration:none}
 </style>
 </head>
 <body>
-<h1>⚡ Hi, I'm Sparky King</h1>
-<p>| Developer |</p>
-<br>
-<a href="https://github.com/Sparky-King/Sparky-King">My GitHub</a>
+
+<nav><b>⚡ SPARKY KING</b><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav>
+
+<div class="hero">
+<span>✦ AVAILABLE FOR OPPORTUNITIES</span>
+<h1>Hi, I'm <i>Binoy Biju</i><br>aka Sparky King ⚡</h1>
+<p>BSc Mathematics Student | RBI Aspirant | Aspiring Developer from Kerala, India. I love building cool websites and learning AI.</p>
+<div class="btns">
+<a class="btn" href="https://github.com/Sparky-King">View My GitHub ↗</a>
+<a class="btn2" href="#contact">Contact Me</a>
+</div>
+</div>
+
+<section id="about">
+<h2>About <span>Me</span></h2>
+<div class="card"><p>Hi! Njan Binoy Biju, Chirayinkeezhu, Kerala. BSc Maths padikkunnu. Maths, Technology, AI il valare interest undu. RBI Grade A exam nu prepare cheyyunnu, koode websites um build cheyyunnu. Ente dream - oru nalla developer + officer aavanam.</p></div>
+</section>
+
+<section id="skills">
+<h2>My <span>Skills</span></h2>
+<div class="skills"><div>HTML & CSS</div><div>JavaScript</div><div>Git & GitHub</div><div>Mathematics</div><div>Problem Solving</div><div>AI Tools</div><div>UI Design</div></div>
+</section>
+
+<section id="projects">
+<h2>My <span>Projects</span></h2>
+<div class="grid">
+<div class="card"><h3>⚡ Personal Portfolio</h3><p>Ente first live website - GitHub Pages il host cheythirikkunnu.</p></div>
+<div class="card"><h3>📚 RBI Study Tracker</h3><p>Coming Soon - Daily study tracking app.</p></div>
+<div class="card"><h3>🤖 AI Explorer</h3><p>Hugging Face models explore cheythu padikkunnu.</p></div>
+<div class="card"><h3>💡 Next Project?</h3><p>Ninte idea ivide varum! Enikku message ayachu.</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Let's <span>Connect</span></h2>
+<div class="card" style="text-align:center">
+<p style="font-size:18px;margin-bottom:15px">Oru project undo? Allenkil just hello parayanano?</p>
+<a href="https://github.com/Sparky-King" style="color:#ffcc00;font-weight:bold;text-decoration:none;font-size:18px">github.com/Sparky-King ↗</a>
+<br><br>
+<p style="color:#777">Instagram: @_b.n0h_</p>
+</div>
+</section>
+
+<footer>© 2026 Sparky King - Made with ❤️ in Kerala</footer>
+
 </body>
 </html>
